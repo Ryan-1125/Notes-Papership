@@ -3,8 +3,8 @@ slug: "c有关素数"
 title: C++有关素数
 published: 2025-04-23
 description: "一些C++笔记"
-tags: [专必, 代码]
-category: 代码
+tags: [专必, 算法]
+category: 算法
 draft: false
 ---
 
