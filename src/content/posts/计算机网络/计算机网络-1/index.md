@@ -3,7 +3,7 @@ slug: "计算机网络-1"
 title: 计网 (1) 计算机网络和因特网
 published: 2026-03-04
 description: "计算机网络第1章 | 计算机网络和因特网"
-tags: [大二下, 专必, 计算机网络]
+tags: [专必, 计算机网络]
 category: 计算机网络
 draft: false
 private: false
@@ -160,7 +160,7 @@ private: false
 >
 > ###### 时延
 >
-> - 端到端时延 (简化版): $\large d_{端到端}=N\cdot\frac{L}{R}$
+> - 端到端时延 (简化版): $\large d_{\text{端到端}}=N\cdot\frac{L}{R}$
 >     - 其中: $L$ 为分组长度 (bit), $R$ 为链路的传输速率 (bit/s);
 > - 排队时延 (queuing delay)
 >     - 当某条链路正忙时, 路由器中的对应分组必须**在输出缓存中等待**, 该时延称为排队时延;
@@ -298,7 +298,7 @@ private: false
 >###### 计算公式
 >
 >$$
->\Large流量强度 = \frac{比特到达队列的速率}{比特从队列 推出的速率}
+>\Large\text{流量强度} = \frac{\text{比特到达队列的速率}}{\text{比特从队列 推出的速率}}
 >$$
 >
 >---

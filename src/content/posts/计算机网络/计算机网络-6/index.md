@@ -3,7 +3,7 @@ slug: "计算机网络-6"
 title: 计网 (6) 链路层和局域网
 published: 2026-04-08
 description: "计算机网络第6章 | 链路层和局域网"
-tags: [大二下, 专必, 计算机网络]
+tags: [专必, 计算机网络]
 category: 计算机网络
 draft: false
 private: false
@@ -370,7 +370,7 @@ private: false
 >###### 效率
 > 
 >$$
-> \Large 效率=\frac{1}{1+\frac{5\cdot d_{pror}}{d_{trans}}}
+> \Large \text{效率}=\frac{1}{1+\frac{5\cdot d_{pror}}{d_{trans}}}
 >$$
 > 
 > - $d_{prop}$ : 信号在任何两个节点之间传播时延的最大值;

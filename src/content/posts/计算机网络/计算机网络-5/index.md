@@ -3,7 +3,7 @@ slug: "计算机网络-5"
 title: 计网 (5) 网络层：控制平面
 published: 2026-04-01
 description: "计算机网络第5章 | 网络层：控制平面"
-tags: [大二下, 专必, 计算机网络]
+tags: [专必, 计算机网络]
 category: 计算机网络
 draft: false
 private: false

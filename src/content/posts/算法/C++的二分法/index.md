@@ -3,8 +3,8 @@ slug: "c的二分法"
 title: C++的二分法
 published: 2025-04-23
 description: "一些C++笔记"
-tags: [专必, 算法]
-category: C++
+tags: [专必, 代码]
+category: 代码
 draft: false
 ---
 <!--来自代码随想录-->
@@ -24,7 +24,7 @@ draft: false
 
 代码如下：（详细注释）
 
-```CPP
+```cpp
 // 版本一
 class Solution {
 public:
@@ -66,7 +66,7 @@ public:
 
 代码如下：（详细注释）
 
-```CPP
+```cpp
 // 版本二
 class Solution {
 public:

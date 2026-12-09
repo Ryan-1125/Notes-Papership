@@ -3,7 +3,7 @@ slug: "计算机网络-8"
 title: 计网 (8) 计算机网络中的安全
 published: 2026-04-22
 description: "计算机网络第8章 | 计算机网络中的安全"
-tags: [大二下, 专必, 计算机网络]
+tags: [专必, 计算机网络]
 category: 计算机网络
 draft: false
 private: false

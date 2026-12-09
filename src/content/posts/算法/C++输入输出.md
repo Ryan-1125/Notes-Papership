@@ -3,8 +3,8 @@ slug: "c输入输出"
 title: C++的输入输出
 published: 2025-04-23
 description: "一些C++笔记"
-tags: [专必, 算法]
-category: C++
+tags: [专必, 代码]
+category: 代码
 draft: false
 ---
 

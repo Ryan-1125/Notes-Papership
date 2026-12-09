@@ -3,7 +3,7 @@ slug: "计算机网络-3"
 title: 计网 (3) 运输层
 published: 2026-03-18
 description: "计算机网络第3章 | 运输层"
-tags: [大二下, 专必, 计算机网络]
+tags: [专必, 计算机网络]
 category: 计算机网络
 draft: false
 private: false
@@ -350,7 +350,7 @@ private: false
 >
 > - 定义: 利用率(utilization)
 >    $$
->     \Large \frac{传输时延}{传输时延 + 传播时延}
+>     \Large \frac{\text{传输时延}}{\text{传输时延} + \text{传播时延}}
 >    $$
 > 
 >     - 发送方实际忙于将发送比特送进信道的时间 (传输时延) , 与发送时间 (传输 + 传播时延) 之比;
@@ -1335,7 +1335,7 @@ private: false
 
 > 假设窗口长度为 $W$, 当前的往返时间是 $RTT$ :
 >
-> $\large 一条连接的平均吞吐量 = \frac{0.75\times W}{RTT}$;
+> $\large \text{一条连接的平均吞吐量} = \frac{0.75\times W}{RTT}$;
 >
 > ---
 >
@@ -1344,7 +1344,7 @@ private: false
 #### 经由高带宽路径的 TCP
 
 > $$
-> \large 一条连接的平均吞吐量 = \frac{1.22\times MSS}{RTT \sqrt{L}}
+> \large \text{一条连接的平均吞吐量} = \frac{1.22\times MSS}{RTT \sqrt{L}}
 > $$
 >
 > - 其中: $L$ 为丢包率;

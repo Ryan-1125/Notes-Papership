@@ -3,7 +3,7 @@ slug: "计算机网络-4"
 title: 计网 (4) 网络层：数据平面
 published: 2026-03-25
 description: "计算机网络第4章 | 网络层：数据平面"
-tags: [大二下, 专必, 计算机网络]
+tags: [专必, 计算机网络]
 category: 计算机网络
 draft: false
 private: false
