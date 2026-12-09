@@ -57,9 +57,9 @@ export type Tag = {
 	count: number;
 };
 
-export async function getTagList(): Promise<Tag[]> {
+export async function getTagList(includePrivate = false): Promise<Tag[]> {
 	const allBlogPosts = await getCollection<"posts">("posts", ({ data }) => {
-		return !data.private && (!import.meta.env.PROD || !data.draft);
+		return (includePrivate || !data.private) && (!import.meta.env.PROD || !data.draft);
 	});
 
 	const countMap: { [key: string]: number } = {};
@@ -84,9 +84,9 @@ export type Category = {
 	url: string;
 };
 
-export async function getCategoryList(): Promise<Category[]> {
+export async function getCategoryList(includePrivate = false): Promise<Category[]> {
 	const allBlogPosts = await getCollection<"posts">("posts", ({ data }) => {
-		return !data.private && (!import.meta.env.PROD || !data.draft);
+		return (includePrivate || !data.private) && (!import.meta.env.PROD || !data.draft);
 	});
 	const count: { [key: string]: number } = {};
 	allBlogPosts.forEach((post: { data: { category: string | null } }) => {

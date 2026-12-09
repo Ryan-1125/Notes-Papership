@@ -35,6 +35,7 @@ export function listenForArchiveCode(unlock: () => void): () => void {
   } catch {
    // The current archive can still be unlocked when storage is disabled.
   }
+  window.dispatchEvent(new Event("papership:archive-unlocked"));
   unlock();
  }
 
