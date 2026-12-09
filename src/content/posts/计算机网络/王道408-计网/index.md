@@ -3,7 +3,7 @@ slug: "王道408-计网"
 title: 王道408-计网
 published: 2026-03-31
 description: "408笔记"
-tags: [全部笔记,考研,王道408,计算机网络]
+tags: [考研, 王道408, 计算机网络]
 category: 计算机网络
 draft: false
 ---

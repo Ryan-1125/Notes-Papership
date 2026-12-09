@@ -3,7 +3,7 @@ slug: "王道408-数据结构"
 title: 王道408-数据结构
 published: 2026-03-31
 description: "(draft)图片待修复"
-tags: [全部笔记,考研,王道408,数据结构]
+tags: [考研, 王道408, 数据结构]
 category: 数据结构
 draft: false
 ---

@@ -3,7 +3,7 @@ slug: "王道408-计组"
 title: 王道408-计组
 published: 2026-03-31
 description: "(draft)图片待修复"
-tags: [全部笔记,考研,王道408,计算机组成原理]
+tags: [考研, 王道408, 计算机组成原理]
 category: 计算机组成原理
 draft: false
 ---

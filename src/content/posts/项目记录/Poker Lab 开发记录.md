@@ -4,7 +4,7 @@ title: Poker Lab 开发记录
 published: 2026-10-09
 description: 算法、交互打磨与 AI 协作的边界
 tags: [项目]
-category: ''
+category: '项目记录'
 draft: false
 ---
 

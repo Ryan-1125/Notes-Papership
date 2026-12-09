@@ -3,7 +3,7 @@ slug: "王道408-操作系统"
 title: 王道408-操作系统
 published: 2026-03-31
 description: "(draft)图片待修复"
-tags: [全部笔记,考研,王道408,操作系统]
+tags: [考研, 王道408, 操作系统]
 category: 操作系统
 draft: false
 ---
