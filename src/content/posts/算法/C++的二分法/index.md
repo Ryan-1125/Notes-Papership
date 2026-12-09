@@ -1,9 +1,9 @@
 ---
 slug: "c的二分法"
 title: C++的二分法
-published: 2025-04-09
+published: 2025-04-23
 description: "一些C++笔记"
-tags: [专必, C++]
+tags: [专必, 算法]
 category: C++
 draft: false
 ---
