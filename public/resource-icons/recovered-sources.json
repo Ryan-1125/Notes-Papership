@@ -1,0 +1,22 @@
+[
+  {
+    "name": "CS 自学指南",
+    "source": "https://icon.horse/icon/csdiy.wiki",
+    "local": "/resource-icons/recovered-csdiy.wiki.png"
+  },
+  {
+    "name": "Hello 算法",
+    "source": "https://favicon.im/www.hello-algo.com?larger=true",
+    "local": "/resource-icons/recovered-www.hello-algo.com.png"
+  },
+  {
+    "name": "NameSilo",
+    "source": "https://favicon.im/www.namesilo.com?larger=true",
+    "local": "/resource-icons/recovered-www.namesilo.com.png"
+  },
+  {
+    "name": "CyberChef",
+    "source": "https://cdn.jsdelivr.net/gh/gchq/CyberChef@master/src/web/static/images/cyberchef-128x128.png",
+    "local": "/resource-icons/recovered-gchq.github.io.png"
+  }
+]

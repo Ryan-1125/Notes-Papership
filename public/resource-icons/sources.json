@@ -1,0 +1,544 @@
+{
+  "updated": "2026-12-09T18:29:32.897Z",
+  "resources": [
+    {
+      "name": "SSE Market",
+      "url": "https://ssemarket.cn/new",
+      "old": "https://sse-market-source-1320172928.cos.ap-guangzhou.myqcloud.com/src/images/resized/1766031401046520062_1000021328.jpg",
+      "id": 1,
+      "local": "/resource-icons/01-ssemarket.cn.png",
+      "source": "https://ssemarket.cn/new/apple-touch-icon.png",
+      "hash": "0ddf8c38863ab884280f85fa887a03fae9f8444e129116532df08d11b40a18ba"
+    },
+    {
+      "name": "Matrix",
+      "url": "https://matrix.sysu.edu.cn/home",
+      "old": "https://matrix.sysu.edu.cn/assets/images/logowhite.svg",
+      "id": 2,
+      "local": "/resource-icons/02-matrix.sysu.edu.cn.png",
+      "source": "https://matrix.sysu.edu.cn/assets/images/favicon.ico",
+      "hash": "aa71e7f6f6083a1e5ac06e3c0f4650f74e26e0c0dbfd9d4c802f6f294dfaedbb"
+    },
+    {
+      "name": "ChatGPT",
+      "url": "https://chatgpt.com/",
+      "old": "https://chatgpt.com/favicon.ico",
+      "id": 3,
+      "local": "/resource-icons/03-chatgpt.com.png",
+      "source": "https://cdn.oaistatic.com/assets/favicon-32x32-p4ktpm1x.webp"
+    },
+    {
+      "name": "Google AI Studio",
+      "url": "https://aistudio.google.com/",
+      "old": "https://aistudio.google.com/favicon.ico",
+      "id": 4,
+      "error": "No valid downloadable icon"
+    },
+    {
+      "name": "Copilot",
+      "url": "https://copilot.microsoft.com/",
+      "old": "https://copilot.microsoft.com/favicon.ico",
+      "id": 5,
+      "error": "No valid downloadable icon"
+    },
+    {
+      "name": "Kimi",
+      "url": "https://www.kimi.com/",
+      "old": "https://www.kimi.com/favicon.ico",
+      "id": 6,
+      "local": "/resource-icons/06-www.kimi.com.png",
+      "source": "https://www.kimi.com/pwa-192.png",
+      "hash": "571a1cd21535eb20296e221a8bd583b0177706a67d9d0806927880680854d57a"
+    },
+    {
+      "name": "豆包",
+      "url": "https://www.doubao.com/",
+      "old": "https://www.doubao.com/favicon.ico",
+      "id": 7,
+      "local": "/resource-icons/07-www.doubao.com.png",
+      "source": "https://lf-flow-web-cdn.doubao.com/obj/flow-doubao/doubao/doubao_avatar_red_favicon_v2.png",
+      "hash": "1ada2b6072698e2639e51b2cda54879e16efc38fdf408e4935c34dd89fe52f58"
+    },
+    {
+      "name": "千问",
+      "url": "https://www.qianwen.com/",
+      "old": "https://www.qianwen.com/favicon.ico",
+      "id": 8,
+      "local": "/resource-icons/08-www.qianwen.com.png",
+      "source": "https://img.alicdn.com/imgextra/i2/O1CN01taBbMS1CfyJoOt0lB_!!6000000000109-2-tps-80-80.png",
+      "hash": "85bddcff3375c3277586b4d08fb4321835d33081b76f77725025c4c04a035aef"
+    },
+    {
+      "name": "DeepSeek",
+      "url": "https://chat.deepseek.com/",
+      "old": "https://chat.deepseek.com/favicon.ico",
+      "id": 9,
+      "local": "/resource-icons/09-chat.deepseek.com.png",
+      "source": "https://fe-static.deepseek.com/chat/icon-180.png",
+      "hash": "8339b66648f023bd808a64ec7ce45298376e835b40097a1d01381f26b254361e"
+    },
+    {
+      "name": "WorkBuddy",
+      "url": "https://copilot.tencent.com/work/",
+      "old": "https://copilot.tencent.com/favicon.ico",
+      "id": 10,
+      "local": "/resource-icons/10-copilot.tencent.com.png",
+      "source": "https://assets.workbuddy.cn/web/workbuddy/8d3761213ef021b070a846bbf2be3aa044f7dcd0/assets/logo.svg",
+      "hash": "8beba55930a394ca23563463cb3cfb94bad69f58b178566c1ff723c8f8d54681"
+    },
+    {
+      "name": "操作系统原理",
+      "url": "https://www.bilibili.com/video/BV1Rt91YfE3n/?spm_id_from=333.1387.favlist.content.click&vd_source=530d3344272b10bc9736a35fb1088be9",
+      "old": "https://i0.hdslb.com/bfs/static/jinkela/long/images/favicon.ico",
+      "id": 11,
+      "local": "/resource-icons/11-www.bilibili.com.png",
+      "source": "https://www.bilibili.com/favicon.ico"
+    },
+    {
+      "name": "王道408考研",
+      "url": "https://space.bilibili.com/95228778/lists/5238325?type=season",
+      "old": "http://home.cskaoyan.com/img/logo1.47131449.png",
+      "id": 12,
+      "local": "/resource-icons/12-space.bilibili.com.png",
+      "source": "http://home.cskaoyan.com/img/logo1.47131449.png",
+      "hash": "984ff7d8fcb1d3d5a3319562552c84aef8ce62b164ab1149592a52dbafb34001"
+    },
+    {
+      "name": "CS 自学指南",
+      "url": "https://csdiy.wiki/",
+      "old": "https://csdiy.wiki/favicon.ico",
+      "id": 13,
+      "error": "No valid downloadable icon"
+    },
+    {
+      "name": "中国大学 MOOC",
+      "url": "https://www.icourse163.org/",
+      "old": "https://www.icourse163.org/favicon.ico",
+      "id": 14,
+      "local": "/resource-icons/14-www.icourse163.org.png",
+      "source": "https://edu-image.nosdn.127.net/32a8dd2a-b9aa-4ec9-abd5-66cd8751befb.png?imageView&quality=100",
+      "hash": "18b581544e918d5c41c835e695d762cfed1b6cdb6abc029a234838d7774e7c24"
+    },
+    {
+      "name": "国家智慧教育平台",
+      "url": "https://www.smartedu.cn/",
+      "old": "https://www.smartedu.cn/favicon.ico",
+      "id": 15,
+      "local": "/resource-icons/15-www.smartedu.cn.png",
+      "source": "https://www.smartedu.cn/favicon.ico"
+    },
+    {
+      "name": "MIT OpenCourseWare",
+      "url": "https://ocw.mit.edu/",
+      "old": "https://ocw.mit.edu/favicon.ico",
+      "id": 16,
+      "local": "/resource-icons/16-ocw.mit.edu.png",
+      "source": "https://ocw.mit.edu/favicon.ico"
+    },
+    {
+      "name": "Missing Semester",
+      "url": "https://missing-semester-cn.github.io/",
+      "old": "https://missing-semester-cn.github.io/favicon.ico",
+      "id": 17,
+      "local": "/resource-icons/17-missing-semester-cn.github.io.png",
+      "source": "https://missing-semester-cn.github.io/static/assets/apple-touch-icon.png",
+      "hash": "ce3b84a3a669766c8dffba7875340f59e0c0a6001ee5b720cb053d96435b96bf"
+    },
+    {
+      "name": "LeetCode",
+      "url": "https://leetcode.cn",
+      "old": "https://leetcode.com/favicon-32x32.png",
+      "id": 18,
+      "local": "/resource-icons/18-leetcode.cn.png",
+      "source": "https://leetcode.com/favicon-32x32.png",
+      "hash": "1b515d0a2086c69a7f9ea99283dd84404cba39993c6a740784571020b30c32aa"
+    },
+    {
+      "name": "代码随想录题单",
+      "url": "https://www.programmercarl.com/qita/12.list.html",
+      "old": "https://file1.kamacoder.com/i/web/2025-09-18_13-05-01.jpg",
+      "id": 19,
+      "local": "/resource-icons/19-www.programmercarl.com.png",
+      "source": "https://file1.kamacoder.com/i/web/20250421212153.png",
+      "hash": "53bf18b5baa3e50aa672a2d08d47db9679872dcd5444f948f846d6ceffb59150"
+    },
+    {
+      "name": "洛谷",
+      "url": "https://www.luogu.com.cn/problem/list",
+      "old": "https://fecdn.luogu.com.cn/columba/static.0e9e3dd97eb08d49.logo-single.png",
+      "id": 20,
+      "local": "/resource-icons/20-www.luogu.com.cn.png",
+      "source": "https://fecdn.luogu.com.cn/columba/static.0e9e3dd97eb08d49.logo-single.png",
+      "hash": "5fb8744eb561bc333852a60e4ad05575f80fc1a9426e690a173b3de84c5aac22"
+    },
+    {
+      "name": "dotcpp",
+      "url": "https://www.dotcpp.com/",
+      "old": "https://www.dotcpp.com/oj/template/bs3/img/c_logo.png",
+      "id": 21,
+      "local": "/resource-icons/21-www.dotcpp.com.png",
+      "source": "https://www.dotcpp.com/oj/template/bs3/img/c_logo.png",
+      "hash": "f59b5df55fa6e9fa11d4591311691a82f9e6705984942f21356d0b4f74bec64d"
+    },
+    {
+      "name": "Hello 算法",
+      "url": "https://www.hello-algo.com/",
+      "old": "https://www.hello-algo.com/favicon.ico",
+      "id": 22,
+      "error": "No valid downloadable icon"
+    },
+    {
+      "name": "OI Wiki",
+      "url": "https://oi-wiki.org/",
+      "old": "https://oi-wiki.org/favicon.ico",
+      "id": 23,
+      "local": "/resource-icons/23-oi-wiki.org.png",
+      "source": "https://oi-wiki.org/favicon.ico"
+    },
+    {
+      "name": "Quick Reference",
+      "url": "https://wangchujiang.com/reference/",
+      "old": "https://wangchujiang.com/reference/icons/touch-icon-iphone.png",
+      "id": 24,
+      "local": "/resource-icons/24-wangchujiang.com.png",
+      "source": "https://wangchujiang.com/reference/icons/favicon.svg",
+      "hash": "d23ea9739050d0e40b9fee72611995e5e59eb542c65c0e68063d1e54f6bbdf71"
+    },
+    {
+      "name": "菜鸟教程",
+      "url": "https://www.runoob.com/",
+      "old": "https://static.char123.com/images/icon/mobile-icon.png",
+      "id": 25,
+      "local": "/resource-icons/25-www.runoob.com.png",
+      "source": "https://static.char123.com/images/icon/mobile-icon.png",
+      "hash": "fc56bbcf13c6c52beaabe963c83e3ca3d04f35c3bb13432ac45cbb2b7644eb0f"
+    },
+    {
+      "name": "Markdown 教程",
+      "url": "https://markdown.com.cn/basic-syntax/",
+      "old": "https://www.runoob.com/wp-content/uploads/2019/03/iconfinder_markdown_298823.png",
+      "id": 26,
+      "local": "/resource-icons/26-markdown.com.cn.png",
+      "source": "https://www.runoob.com/wp-content/uploads/2019/03/iconfinder_markdown_298823.png",
+      "hash": "935a229e5d8c22b6c84e77730adf5f89795fd1ccc21ca0db7f69a4c5db862f14"
+    },
+    {
+      "name": "RustWiki",
+      "url": "https://rustwiki.org/zh-CN/book/",
+      "old": "https://rustwiki.org/img/favicon.ico",
+      "id": 27,
+      "local": "/resource-icons/27-rustwiki.org.png",
+      "source": "https://rustwiki.org/zh-CN/book/favicon.svg",
+      "hash": "2453893aaab4843c97bc0177a4b08b29b2e72809e8b39afae1d32af27371a54b"
+    },
+    {
+      "name": "Rust语言圣经",
+      "url": "https://beatai.org/rust-course/about-book",
+      "old": "https://beatai.org/favicon.ico",
+      "id": 28,
+      "local": "/resource-icons/28-beatai.org.png",
+      "source": "https://beatai.org/favicon.ico"
+    },
+    {
+      "name": "Astro文档",
+      "url": "https://docs.astro.build/zh-cn/getting-started/",
+      "old": "https://docs.astro.build/favicon.ico",
+      "id": 29,
+      "local": "/resource-icons/29-docs.astro.build.png",
+      "source": "https://docs.astro.build/favicon.ico",
+      "hash": "d9dcd048e31983edd9b7825a085718f25829b266791873b7e719eeafb59b4dd3"
+    },
+    {
+      "name": "MDN Web Docs",
+      "url": "https://developer.mozilla.org/zh-CN/",
+      "old": "https://cdn.jsdelivr.net/npm/simple-icons@13/icons/mdnwebdocs.svg",
+      "id": 30,
+      "local": "/resource-icons/30-developer.mozilla.org.png",
+      "source": "https://developer.mozilla.org/apple-touch-icon.png",
+      "hash": "1146bf332ff099eed333534da4abcb012d71cf8bf7941d9efd1d3a12ac02d53f"
+    },
+    {
+      "name": "cppreference",
+      "url": "https://cppreference.com/",
+      "old": "https://cppreference.com/favicon.ico",
+      "id": 31,
+      "error": "No valid downloadable icon"
+    },
+    {
+      "name": "DevDocs",
+      "url": "https://devdocs.io/",
+      "old": "https://devdocs.io/favicon.ico",
+      "id": 32,
+      "local": "/resource-icons/32-devdocs.io.png",
+      "source": "https://devdocs.io/images/apple-icon-160.png",
+      "hash": "28b30a2de92d62a65a50c8b2d03b65d48e5143ba2b244f79e8413844367a17af"
+    },
+    {
+      "name": "Python 官方文档",
+      "url": "https://docs.python.org/zh-cn/3/",
+      "old": "https://docs.python.org/favicon.ico",
+      "id": 33,
+      "local": "/resource-icons/33-docs.python.org.png",
+      "source": "https://docs.python.org/zh-cn/3/_static/py.svg",
+      "hash": "e93871fc786e66f5af603d5d78f08c0047536630ebca2c32305792723cf56614"
+    },
+    {
+      "name": "Java API 文档",
+      "url": "https://docs.oracle.com/en/java/javase/21/docs/api/",
+      "old": "https://docs.oracle.com/favicon.ico",
+      "id": 34,
+      "local": "/resource-icons/34-docs.oracle.com.png",
+      "source": "https://docs.oracle.com/favicon.ico"
+    },
+    {
+      "name": "Pro Git 中文版",
+      "url": "https://git-scm.com/book/zh/v2",
+      "old": "https://git-scm.com/favicon.ico",
+      "id": 35,
+      "local": "/resource-icons/35-git-scm.com.png",
+      "source": "https://git-scm.com/favicon.ico"
+    },
+    {
+      "name": "GitHub",
+      "url": "https://github.com",
+      "old": "https://cdn.jsdelivr.net/npm/simple-icons@13/icons/github.svg",
+      "id": 36,
+      "local": "/resource-icons/36-github.com.png",
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@13/icons/github.svg",
+      "hash": "17fa81966559346aeff3be0d65a26e80065a49313aca65f1fc3ff0e0d74a3f88"
+    },
+    {
+      "name": "CSDN",
+      "url": "https://blog.csdn.net/",
+      "old": "https://g.csdnimg.cn/static/logo/favicon32.ico",
+      "id": 37,
+      "local": "/resource-icons/37-blog.csdn.net.png",
+      "source": "https://g.csdnimg.cn/static/logo/favicon32.ico"
+    },
+    {
+      "name": "测试之家 TesterHome",
+      "url": "https://testerhome.com/",
+      "old": "https://testerhome.com/favicon.ico",
+      "id": 38,
+      "local": "/resource-icons/38-testerhome.com.png",
+      "source": "https://testerhome.com/photo/favicon.png",
+      "hash": "99b1c72486cdeef703ff42b59c4fde42c6e257617950b74c099faab37379736a"
+    },
+    {
+      "name": "牛客网",
+      "url": "https://www.nowcoder.com/",
+      "old": "https://www.nowcoder.com/favicon.ico",
+      "id": 39,
+      "local": "/resource-icons/39-www.nowcoder.com.png",
+      "source": "https://static.nowcoder.com/fe/file/images/nowpick/web/www-favicon.ico"
+    },
+    {
+      "name": "Stack Overflow",
+      "url": "https://stackoverflow.com/",
+      "old": "https://stackoverflow.com/favicon.ico",
+      "id": 40,
+      "error": "No valid downloadable icon"
+    },
+    {
+      "name": "appicon-forge",
+      "url": "https://zhangyu1818.github.io/appicon-forge/",
+      "old": "https://zhangyu1818.github.io/appicon-forge/assets/favicon-e9-BFwBn.ico",
+      "id": 41,
+      "local": "/resource-icons/41-zhangyu1818.github.io.png",
+      "source": "https://zhangyu1818.github.io/appicon-forge/assets/favicon-e9-BFwBn.ico"
+    },
+    {
+      "name": "Shields.io",
+      "url": "https://shields.io/",
+      "old": "https://shields.io/img/favicon.ico",
+      "id": 42,
+      "local": "/resource-icons/42-shields.io.png",
+      "source": "https://shields.io/img/favicon.ico"
+    },
+    {
+      "name": "NameSilo",
+      "url": "https://www.namesilo.com/",
+      "old": "https://www.namesilo.com/favicon.ico",
+      "id": 43,
+      "error": "No valid downloadable icon"
+    },
+    {
+      "name": "BeJSON",
+      "url": "https://www.bejson.com/",
+      "old": "https://www.bejson.com/favicon.ico",
+      "id": 44,
+      "local": "/resource-icons/44-www.bejson.com.png",
+      "source": "https://www.bejson.com/favicon.ico"
+    },
+    {
+      "name": "regex101",
+      "url": "https://regex101.com/",
+      "old": "https://regex101.com/favicon.ico",
+      "id": 45,
+      "local": "/resource-icons/45-regex101.com.png",
+      "source": "https://regex101.com/static/assets/icons/favicon-196.png",
+      "hash": "9986c9fa48033f5403f8fbb5586cbb3d1cb5c4b43b8d0a105127dfb7107966f3"
+    },
+    {
+      "name": "CyberChef",
+      "url": "https://gchq.github.io/CyberChef/",
+      "old": "https://gchq.github.io/favicon.ico",
+      "id": 46,
+      "error": "No valid downloadable icon"
+    },
+    {
+      "name": "Can I use",
+      "url": "https://caniuse.com/",
+      "old": "https://caniuse.com/favicon.ico",
+      "id": 47,
+      "local": "/resource-icons/47-caniuse.com.png",
+      "source": "https://caniuse.com/img/favicon-128.png",
+      "hash": "414d1966194cc418941359e61aa4b18ada7d6c720a78cef851296e0fb6df64c3"
+    },
+    {
+      "name": "draw.io",
+      "url": "https://app.diagrams.net/",
+      "old": "https://app.diagrams.net/favicon.ico",
+      "id": 48,
+      "local": "/resource-icons/48-app.diagrams.net.png",
+      "source": "https://app.diagrams.net/images/apple-touch-icon.png",
+      "hash": "2724fd2ad9f86a13da3b3dc2be190091a225a29475a9bb1d6071f877d74bace2"
+    },
+    {
+      "name": "ProcessOn",
+      "url": "https://www.processon.com/",
+      "old": "https://www.processon.com/favicon.ico",
+      "id": 49,
+      "local": "/resource-icons/49-www.processon.com.png",
+      "source": "https://www.processon.com/public_login/favicon.983368c6.ico"
+    },
+    {
+      "name": "Excalidraw",
+      "url": "https://excalidraw.com/",
+      "old": "https://excalidraw.com/favicon.ico",
+      "id": 50,
+      "local": "/resource-icons/50-excalidraw.com.png",
+      "source": "https://excalidraw.com/apple-touch-icon.png",
+      "hash": "fa5a3ca18b877b2601ddecb6aa1d9cc99796f63a2631c2ea484d54ea56ce95b8"
+    },
+    {
+      "name": "Overleaf",
+      "url": "https://www.overleaf.com/",
+      "old": "https://www.overleaf.com/favicon.ico",
+      "id": 51,
+      "local": "/resource-icons/51-www.overleaf.com.png",
+      "source": "https://www.overleaf.com/favicon.ico"
+    },
+    {
+      "name": "Mermaid Live Editor",
+      "url": "https://mermaid.live/",
+      "old": "https://mermaid.live/favicon.ico",
+      "id": 52,
+      "local": "/resource-icons/52-mermaid.live.png",
+      "source": "https://mermaid.live/favicon.png",
+      "hash": "db5ac3913df46db556287b45b9d6f8d256225ec8a56c6ef85a4167db4d2b5f78"
+    },
+    {
+      "name": "iLovePDF",
+      "url": "https://www.ilovepdf.com/zh-cn",
+      "old": "https://www.ilovepdf.com/favicon.ico",
+      "id": 53,
+      "local": "/resource-icons/53-www.ilovepdf.com.png",
+      "source": "https://www.ilovepdf.com/img/app-icon.png",
+      "hash": "0185f7baebb7ba0af491bbce783e6149ea2ea5471fdfc63d99b8c02f904b9016"
+    },
+    {
+      "name": "iLoveIMG",
+      "url": "https://www.iloveimg.com/zh-cn",
+      "old": "https://www.iloveimg.com/favicon.ico",
+      "id": 54,
+      "local": "/resource-icons/54-www.iloveimg.com.png",
+      "source": "https://www.iloveimg.com/img/favicons-img/favicon-16x16.png",
+      "hash": "a78bd0659dfbbd57704cb17e3a74f33c4acb85ef04ef1afa256c0ce6f63a4567"
+    },
+    {
+      "name": "TinyPNG",
+      "url": "https://tinypng.com/",
+      "old": "https://tinypng.com/favicon.ico",
+      "id": 55,
+      "local": "/resource-icons/55-tinypng.com.png",
+      "source": "https://tinypng.com/images/apple-touch-icon.png",
+      "hash": "b3c9d1c9eedaaf448c793765130141b039a1e89817cbf37efb2a5d679aa6b639"
+    },
+    {
+      "name": "Squoosh",
+      "url": "https://squoosh.app/",
+      "old": "https://squoosh.app/favicon.ico",
+      "id": 56,
+      "local": "/resource-icons/56-squoosh.app.png",
+      "source": "https://squoosh.app/c/icon-large-maskable-c2078ced.png",
+      "hash": "fe16e0c87b1f6e65314e0301ab012029f000f813b12a54a74a6c85d27749aba4"
+    },
+    {
+      "name": "维基百科",
+      "url": "https://zh.wikipedia.org/",
+      "old": "https://zh.wikipedia.org/favicon.ico",
+      "id": 57,
+      "error": "No valid downloadable icon"
+    },
+    {
+      "name": "Google Scholar",
+      "url": "https://scholar.google.com/",
+      "old": "https://scholar.google.com/favicon.ico",
+      "id": 58,
+      "error": "No valid downloadable icon"
+    },
+    {
+      "name": "Semantic Scholar",
+      "url": "https://www.semanticscholar.org/",
+      "old": "https://www.semanticscholar.org/favicon.ico",
+      "id": 59,
+      "local": "/resource-icons/59-www.semanticscholar.org.png",
+      "source": "https://cdn.semanticscholar.org/67ba3997e2334c9a/img/favicon-196x196.png",
+      "hash": "31f8575fa3ad2ed64e22480f81fb34360e6f236f0eb637f3e08f8bcf1e1ec922"
+    },
+    {
+      "name": "arXiv",
+      "url": "https://arxiv.org/",
+      "old": "https://arxiv.org/favicon.ico",
+      "id": 60,
+      "local": "/resource-icons/60-arxiv.org.png",
+      "source": "https://arxiv.org/static/browse/0.3.4/images/icons/apple-touch-icon.png",
+      "hash": "b5c422e357bf4f817f49f30540b72bd931bf2a7a8614d85d0260de6b18720485"
+    },
+    {
+      "name": "dazidazi",
+      "url": "https://dazidazi.com/",
+      "old": "https://dazidazi.com/images/dazilogo.png",
+      "id": 61,
+      "local": "/resource-icons/61-dazidazi.com.png",
+      "source": "https://dazidazi.com/images/dazilogo.png",
+      "hash": "f7256f44616ca931e571b8c90c6ab2697adf4c39c627299ad87def6e9b553662"
+    },
+    {
+      "name": "Qwerty Learner",
+      "url": "https://qwerty.kaiyi.cool/",
+      "old": "https://qwerty.kaiyi.cool/assets/logo-95f41da4.svg",
+      "id": 62,
+      "local": "/resource-icons/62-qwerty.kaiyi.cool.png",
+      "source": "https://qwerty.kaiyi.cool/apple-touch-icon.png",
+      "hash": "fcca9d4a6868344b97cc8e80f39a7e00bbc2172bfc569e799ae2e8d08b208a1f"
+    },
+    {
+      "name": "typing.io",
+      "url": "https://typing.io/lessons",
+      "old": "https://qwerty.kaiyi.cool/assets/logo-95f41da4.svg",
+      "id": 63,
+      "local": "/resource-icons/63-typing.io.png",
+      "source": "https://typing.io/favicon.ico"
+    },
+    {
+      "name": "剑桥词典",
+      "url": "https://dictionary.cambridge.org/zhs/",
+      "old": "https://dictionary.cambridge.org/favicon.ico",
+      "id": 64,
+      "local": "/resource-icons/64-dictionary.cambridge.org.png",
+      "source": "https://dictionary.cambridge.org/zhs/external/images/apple-touch-icon-precomposed.png?version=6.0.84"
+    }
+  ]
+}

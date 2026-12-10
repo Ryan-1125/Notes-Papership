@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-10T05:16:36.854Z",
+  "results": [
+    {
+      "name": "Copilot",
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/copilot-color.svg",
+      "nativeSize": 32,
+      "local": "/resource-icons/updated-copilot.microsoft.com.png"
+    },
+    {
+      "name": "CS 自学指南",
+      "error": "unavailable"
+    },
+    {
+      "name": "Hello 算法",
+      "error": "unavailable"
+    },
+    {
+      "name": "Stack Overflow",
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/stackoverflow.svg",
+      "nativeSize": 64,
+      "local": "/resource-icons/updated-stackoverflow.com.png"
+    },
+    {
+      "name": "cppreference",
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/cplusplus.svg",
+      "nativeSize": 64,
+      "local": "/resource-icons/updated-cppreference.com.png"
+    },
+    {
+      "name": "NameSilo",
+      "error": "unavailable"
+    },
+    {
+      "name": "iLoveIMG",
+      "source": "https://www.iloveimg.com/img/favicons-img/apple-icon-180x180.png",
+      "nativeSize": 180,
+      "local": "/resource-icons/updated-www.iloveimg.com.png"
+    },
+    {
+      "name": "CyberChef",
+      "error": "unavailable"
+    },
+    {
+      "name": "Grok",
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/grok.svg",
+      "nativeSize": 32,
+      "local": "/resource-icons/updated-grok.com.png"
+    },
+    {
+      "name": "Gemini",
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/gemini-color.svg",
+      "nativeSize": 32,
+      "local": "/resource-icons/updated-gemini.google.com.png"
+    },
+    {
+      "name": "Claude",
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/claude-color.svg",
+      "nativeSize": 32,
+      "local": "/resource-icons/updated-claude.ai.png"
+    },
+    {
+      "name": "Google Scholar",
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/googlescholar.svg",
+      "nativeSize": 64,
+      "local": "/resource-icons/updated-scholar.google.com.png"
+    },
+    {
+      "name": "维基百科",
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/wikipedia.svg",
+      "nativeSize": 64,
+      "local": "/resource-icons/updated-zh.wikipedia.org.png"
+    }
+  ]
+}

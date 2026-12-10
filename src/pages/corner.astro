@@ -58,11 +58,17 @@ const categories = Array.from(new Set(resources.map((item) => item.category)));
                   rel="noopener noreferrer"
                   class="flex items-center p-4 rounded-xl hover:bg-[var(--btn-plain-bg-hover)] transition-all group active:scale-95 border border-transparent hover:border-[var(--primary)]/20 shadow-sm"
                 >
-                  <img
-                    src={item.icon}
-                    alt={item.name}
-                    class="w-10 h-10 rounded-lg object-contain mr-4 shrink-0 transition-transform group-hover:rotate-3"
-                  />
+                  <span class="w-10 h-10 mr-4 p-0.5 shrink-0 flex items-center justify-center rounded-lg overflow-hidden text-[var(--primary)] font-bold" aria-hidden="true">
+                    <span hidden>{item.name.slice(0, 1).toUpperCase()}</span>
+                    <img
+                      src={item.icon}
+                      alt=""
+                      loading="lazy"
+                      decoding="async"
+                      onerror="this.style.display='none'; this.previousElementSibling.hidden=false"
+                      class="w-full h-full object-contain"
+                    />
+                  </span>
                   <div class="overflow-hidden">
                     <div class="font-bold text-lg text-90 group-hover:text-[var(--primary)] truncate">
                       {item.name}
