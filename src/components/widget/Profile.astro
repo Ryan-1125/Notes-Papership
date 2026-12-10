@@ -1,10 +1,14 @@
 ---
 import { Icon } from "astro-icon/components";
 import { profileConfig } from "../../config";
-import { url } from "../../utils/url-utils";
+import { getRawSortedPosts } from "../../utils/content-utils";
+import { getPostUrlBySlug, url } from "../../utils/url-utils";
 import ImageWrapper from "../misc/ImageWrapper.astro";
 
 const config = profileConfig;
+const randomPosts = (await getRawSortedPosts(true))
+    .filter((post) => !post.data.draft)
+    .map((post) => ({ url: getPostUrlBySlug(post.slug), private: post.data.private }));
 ---
 <div class="card-base p-3">
     <a draggable="false" aria-label="Go to About Page" href={url('/about/')}
@@ -21,13 +25,22 @@ const config = profileConfig;
     <div class="px-2">
         <div class="font-bold text-xl text-center mb-1 dark:text-neutral-50 transition">{config.name}</div>
         <div class="h-1 w-5 bg-[var(--primary)] mx-auto rounded-full mb-2 transition"></div>
-        <div class="text-center text-neutral-400 mb-2.5 transition">{config.bio}</div>
+        <div class="text-center whitespace-pre-line text-neutral-400 mb-2.5 transition">{config.bio}</div>
         <div class="flex flex-wrap gap-2 justify-center mb-1">
-            {config.links.length > 1 && config.links.map(item =>
-                    <a rel="me" aria-label={item.name} href={item.url} target="_blank" class="btn-regular rounded-lg h-10 w-10 active:scale-90">
-                        <Icon name={item.icon} class="text-[1.5rem]"></Icon>
+            {config.links.length > 1 && config.links.map((item, index) => (
+                <>
+                    <a rel="me" aria-label={item.name} title={item.name} href={item.url} target="_blank" class="btn-regular rounded-lg h-10 w-10 active:scale-90">
+                        <Icon name={item.icon} aria-hidden="true" class="shrink-0 size-[1.375rem]"></Icon>
                     </a>
-            )}
+                    {index === 0 && (
+                        <button type="button" aria-label="随机读一篇" title="随机读一篇"
+                                data-random-posts={JSON.stringify(randomPosts)}
+                                class="btn-regular rounded-lg h-10 w-10 active:scale-90">
+                            <Icon name="fa6-solid:shuffle" aria-hidden="true" class="shrink-0 size-[1.375rem]" />
+                        </button>
+                    )}
+                </>
+            ))}
             {config.links.length == 1 && <a rel="me" aria-label={config.links[0].name} href={config.links[0].url} target="_blank"
                                             class="btn-regular rounded-lg h-10 gap-2 px-3 font-bold active:scale-95">
                 <Icon name={config.links[0].icon} class="text-[1.5rem]"></Icon>
@@ -37,3 +50,24 @@ const config = profileConfig;
     </div>
 </div>
 
+
+<script>
+    import { isArchiveUnlocked } from "../../utils/private-posts";
+    import { pathsEqual } from "../../utils/url-utils";
+
+    document.addEventListener("click", (event) => {
+        if (!(event.target instanceof Element)) return;
+        const button = event.target.closest<HTMLButtonElement>("button[data-random-posts]");
+        if (!button?.dataset.randomPosts) return;
+
+        const posts: { url: string; private: boolean }[] = JSON.parse(button.dataset.randomPosts);
+        const unlocked = isArchiveUnlocked();
+        const eligible = posts.filter((post) => unlocked || !post.private);
+        const alternatives = eligible.filter((post) =>
+            !pathsEqual(new URL(post.url, location.href).pathname, location.pathname),
+        );
+        const pool = alternatives.length ? alternatives : eligible;
+        const selected = pool[Math.floor(Math.random() * pool.length)];
+        if (selected) location.assign(selected.url);
+    });
+</script>

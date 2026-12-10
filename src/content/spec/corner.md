@@ -228,31 +228,31 @@ resources:
     description: "代码托管与开源社区"
     link: "https://github.com"
     icon: "/resource-icons/36-github.com.png"
-    category: "技术社区与求职"
+    category: "技术社区"
 
   - name: "CSDN"
     description: "国内知名技术开发平台"
     link: "https://blog.csdn.net/"
     icon: "/resource-icons/37-blog.csdn.net.png"
-    category: "技术社区与求职"
+    category: "技术社区"
 
   - name: "测试之家 TesterHome"
     description: "软件测试、自动化工具与工程实践社区"
     link: "https://testerhome.com/"
     icon: "/resource-icons/38-testerhome.com.png"
-    category: "技术社区与求职"
+    category: "技术社区"
 
   - name: "牛客网"
     description: "笔试题库、面试经验与实习校招"
     link: "https://www.nowcoder.com/"
     icon: "/resource-icons/39-www.nowcoder.com.png"
-    category: "技术社区与求职"
+    category: "技术社区"
 
   - name: "Stack Overflow"
     description: "检索编程问题与技术问答"
     link: "https://stackoverflow.com/"
     icon: "/resource-icons/updated-stackoverflow.com.png"
-    category: "技术社区与求职"
+    category: "技术社区"
 
   - name: "appicon-forge"
     description: "简约图标生成工具"
@@ -378,25 +378,20 @@ resources:
     description: "打字打字"
     link: "https://dazidazi.com/"
     icon: "/resource-icons/61-dazidazi.com.png"
-    category: "英语与打字"
+    category: "打字训练"
 
   - name: "Qwerty Learner"
     description: "单词记忆"
     link: "https://qwerty.kaiyi.cool/"
     icon: "/resource-icons/62-qwerty.kaiyi.cool.png"
-    category: "英语与打字"
+    category: "打字训练"
 
   - name: "typing.io"
     description: "Type and explore open source code."
     link: "https://typing.io/lessons"
     icon: "/resource-icons/63-typing.io.png"
-    category: "英语与打字"
+    category: "打字训练"
 
-  - name: "剑桥词典"
-    description: "查询英文释义、例句与英美发音"
-    link: "https://dictionary.cambridge.org/zhs/"
-    icon: "/resource-icons/64-dictionary.cambridge.org.png"
-    category: "英语与打字"
 ---
 
 # 知隅

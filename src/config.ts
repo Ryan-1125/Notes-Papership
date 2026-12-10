@@ -56,21 +56,16 @@ export const navBarConfig: NavBarConfig = {
 export const profileConfig: ProfileConfig = {
 	avatar: "assets/images/avatar.png", // Relative to the /src directory. Relative to the /public directory if it starts with '/'
 	name: "纸船",
-	bio: "在二进制的世界里，筑一阁以听雨，守一星以指路。",
+	bio: "在二进制的世界里，\n筑一阁以听雨，守一星以指路。",
 	links: [
 		{
-			name: "blogs",
-			icon: "cib:bamboo",
+			name: "前往博客站",
+			icon: "fa6-solid:arrow-up-right-from-square",
 			url: "https://blogs.papership.top",
 		},
 		{
-			name: "Bilibili",
-			icon: "fa6-brands:bilibili",
-			url: "https://space.bilibili.com/510746790?spm_id_from=333.1007.0.0",
-		},
-		{
 			name: "LeetCode",
-			icon: "fa6-solid:book-atlas",
+			icon: "cib:leetcode",
 			url: "https://leetcode.cn",
 		},
 		{
